@@ -1,0 +1,69 @@
+{
+  "monthi": [
+    {
+      "id": "3",
+      "hoten_PH61780": "Lê Hoàng Nam",
+      "monthi_PH61780": "Phát triển Web",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-11",
+      "cathi_PH61780": 1
+    },
+    {
+      "id": "4",
+      "hoten_PH61780": "Phạm Minh Tuấn",
+      "monthi_PH61780": "Cơ sở dữ liệu",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-11",
+      "cathi_PH61780": 4
+    },
+    {
+      "id": "5",
+      "hoten_PH61780": "Vũ Thu Thảo",
+      "monthi_PH61780": "Kiểm thử phần mềm",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-12",
+      "cathi_PH61780": 3
+    },
+    {
+      "id": "6",
+      "hoten_PH61780": "Đặng Quốc Hùng",
+      "monthi_PH61780": "Mạng máy tính",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-12",
+      "cathi_PH61780": 2
+    },
+    {
+      "id": "7",
+      "hoten_PH61780": "Hoàng Anh Thư",
+      "monthi_PH61780": "Kỹ năng mềm",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-13",
+      "cathi_PH61780": 1
+    },
+    {
+      "id": "8",
+      "hoten_PH61780": "Bùi Xuân Phát",
+      "monthi_PH61780": "Điện toán đám mây",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-13",
+      "cathi_PH61780": 5
+    },
+    {
+      "id": "9",
+      "hoten_PH61780": "Ngô Gia Bảo",
+      "monthi_PH61780": "Trí tuệ nhân tạo",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-14",
+      "cathi_PH61780": 2
+    },
+    {
+      "id": "10",
+      "hoten_PH61780": "Đỗ Mỹ Linh",
+      "monthi_PH61780": "Tiếng Anh chuyên ngành",
+      "hinhanh_PH61780": "https://cdn-media.sforum.vn/storage/app/media/anh-dep-16.jpg",
+      "ngaythi_PH61780": "2026-05-14",
+      "cathi_PH61780": 3
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
